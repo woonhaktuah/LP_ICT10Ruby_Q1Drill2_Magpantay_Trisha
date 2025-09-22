@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Drill 2</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color:#e7f9fa;
+      }
+      input, button {
+        margin-top: 10px;
+        padding: 8px;
+        display: block;
+      }
+      #output {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #a4d1eb;
+        padding: 15px;
+        border-radius: 5px;
+      }
+        h1 {
+            color:#a4d1eb
+        }
+
+    </style>
+  </head>
+  <body>
+
+    <center>
+
+    <h1>String Showcase: My Basic Info!</h1>
+
+    <label for="name"><strong>Name:</strong></label>
+    <input id="name" type="text" />
+
+    <br>
+
+    <label for="age"><strong>Age:</strong></label>
+    <input id="age" type="number" />
+
+    <br>
+
+    <label for="school"><strong>School:</strong></label>
+    <input id="school" type="text" />
+
+    <br>
+
+    <button id="submit-btn">Generate Message!</button>
+
+    <div id="output"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+   
+    </center>
+
+  </body>
+</html>
